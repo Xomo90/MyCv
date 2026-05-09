@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - NusaV </title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="nav-container">
+            <div class="nav-left">
+            	<img src="logo_nusa.png" alt="logo_atas" class="logo-kecil">
+                <span class="server-name-nav"><b>Nusa V Roleplay</b></span>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="changelog.html">Changelog</a>
+                <a href="team.html">Team</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Nusa V Server</h1>
+                <p class="description">
+                    Server komunitas FiveM, yang dibentuk untuk memenuhi hasrat para Gamer. Kami senantiasa menghadirkan fitur terbaik sehingga dapat dimainkan oleh berbagai kalangan, yuk masuk dan buat ceritamu sendiri.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://discord.gg/vRmVprUswx" class="btn btn-discord" target="_blank">Join DC</a>
+                    <button class="btn btn-copy" onclick="copyIP()">
+                        Copy IP <i class="fas fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+            <br>
+            <div class="hero-image">
+    <img src="logo_nusa.png" class="floating-logo" alt="NusaV">
+    
+    <div class="stats">
+        <div class="stat-box">
+            <span id="discord-count">0</span>
+            <p>Member Online</p>
+        </div>
+        <div class="stat-box">
+            <span id="player-count">0</span>
+            <p>Player Online</p>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+    <br>
+    <!-- Kenapa Main Section -->
+<section class="features">
+    <div class="features-container">
+        <div class="features-image">
+            <img src="logo_nusa.png" alt="NusaV Logo Large">
+        </div>
+        <div class="features-text">
+            <h2>KENAPA HARUS BERMAIN DI NUSA V ROLEPLAY?</h2>
+
+            <div class="feature-item">
+                <h3>1. PENGALAMAN ROLEPLAY YANG REALISTIS & DINAMIS</h3>
+                <p>Disini, Kamu bebas menentukan latar belakang, ambisi, hingga konflik yang ingin kamu jalani, yang semuanya akan berkembang secara alami melalui pertemuan antar pemain.</p>
+            </div>
+
+            <div class="feature-item">
+                <h3>2. KEBEBASAN MEMBANGUN NARASI</h3>
+                <p>Sylvara Roleplay menghadirkan mekanisme gameplay yang tidak monoton dan terus dikembangkan agar pemain tidak cepat bosan. Sistem yang inovatif membuat setiap aktivitas dan roleplay terasa lebih bermakna.</p>
+            </div>
+
+            <div class="feature-item">
+                <h3>3. KOMUNITAS SEHAT</h3>
+                <p>Kami percaya bahwa kualitas roleplay ditentukan oleh kreativitas. Berkomitmen menjaga lingkungan bermain yang adil bagi semua orang, semua pemain memiliki kesempatan yang sama untuk sukses berdasarkan usaha dan peran yang mereka mainkan di lapangan.</p>
+            </div>
+
+            <div class="feature-item">
+                <h3>4. INFRASTRUKTUR SERVER STABIL</h3>
+                <p>Didukung oleh teknis jaringan yang mumpuni, kami memastikan kenyamanan bermain dengan minim kendala teknis atau lag. Tim kami terus melakukan pembaruan berkala berdasarkan masukan komunitas untuk menjaga gameplay tetap segar dan menyenangkan untuk diikuti dalam jangka panjang.</p>
+            </div>
+
+            <div class="features-buttons">
+                <a href="https://bit.ly/peraturanservernusav20sep" class="btn-rules"><i class="fas fa-terminal"></i> Peraturan Server</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Gallery / Info Section -->
+    <section class="gallery">
+        <div class="card">
+            <div class="photo-placeholder">Foto</div>
+            <div class="card-body">
+                <h3>Judul</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="photo-placeholder">Foto</div>
+            <div class="card-body">
+                <h3>Judul</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="photo-placeholder">Foto</div>
+            <div class="card-body">
+                <h3>Judul</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function copyIP() {
+            const ip = "connect main.nusav.id";
+            navigator.clipboard.writeText(ip);
+            alert("IP Address berhasil disalin!");
+        }
+    </script>
+    <footer id="footer">
+        <p class="copyright">&copy; 2026 <span class="server-name-footer">Nusa V Roleplay</span>. All rights reserved.</p>
+    </footer>
+</body>
+</html>

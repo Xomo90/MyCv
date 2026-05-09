@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Nusa V Roleplay</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-nav">
+        <div class="nav-container">
+            <div class="nav-left">
+                <img src="logo_nusa.png" alt="logo" class="logo-kecil">
+                <span class="server-name-nav"><b>Nusa V Roleplay</b></span>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="changelog.html">Changelog</a>
+                <a href="team.html">Team</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bagian Navbar tetap sama -->
+
+<div class="content-wrapper">
+    <!-- BANNER DI LUAR CONTAINER AGAR LEBAR -->
+    <section id="changelog-hero">
+        <div class="hero-overlay">
+            <div class="hero-center-content">
+                <h5>NUSA V ROLEPLAY</h5>
+                <h1>CONTACT <span class="highlight">FORM</span></h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM BARU MASUK KE DALAM CONTAINER -->
+    <div class="container">
+        <section class="contact-section">
+            <h2 class="form-title">Contact form</h2>
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label>* Username Discord</label>
+                    <input type="text" name="discord" placeholder="contoh: budi#1234 atau budi_nusa" required>
+                </div>
+
+                <div class="form-group">
+                    <label>* Steam Hex</label>
+                    <input type="text" name="steam_hex" placeholder="contoh: 1100001abcdef12" required>
+                </div>
+
+                <div class="form-group">
+                    <label>* Email</label>
+                    <input type="email" name="email" placeholder="email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>* Pesan</label>
+                    <textarea name="message" rows="8" placeholder="Tuliskan pesan atau laporan kamu di sini..." required></textarea>
+                </div>
+
+                <div class="form-footer">
+                    <p class="form-note">Kolom yang ditandai * harus diisi</p>
+                    <button type="submit" class="btn-submit">
+                        Kirim Pesan <i class="fas fa-paper-plane"></i>
+                    </button>
+            </form>
+        </section>
+    </div>
+</div>
+
+    <footer id="footer-contact">
+        <p class="copyright">&copy; 2026 <span class="server-name-footer">Nusa V Roleplay</span>. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

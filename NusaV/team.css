@@ -1,0 +1,158 @@
+/* Reset & Body */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0b0b0b;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.content-wrapper {
+    padding-top: 130px;
+    padding-bottom: 50px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Hero Banner Section (Tengah) */
+#team-hero-banner {
+    width: 100%;
+    height: 400px;
+    background: url('banner_nusa.png') no-repeat center center;
+    background-size: cover;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 50px;
+    border-bottom: 4px solid #00a2ff; /* Border Biru */
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero-center-content {
+    text-align: center;
+}
+
+.hero-center-content h5 {
+    letter-spacing: 3px;
+    color: #ccc;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.hero-center-content h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: #00a2ff; /* Ganti Biru */
+}
+
+.hero-center-content p {
+    color: #aaa;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Category Title */
+.team-category {
+    margin-bottom: 60px;
+}
+
+.category-title {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #00a2ff; 
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Grid System */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Member Card */
+.member-card {
+    background: #151515;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    text-align: left;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.member-card:hover {
+    transform: translateY(-10px);
+    border-color: #00a2ff;
+}
+
+
+
+.member-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
+.member-info {
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.member-info h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.member-info p {
+    font-size: 0.9rem;
+    color: #00a2ff; /* Ganti Biru */
+}
+
+/* Footer */
+#footer-team {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.server-name-footer {
+    color: #00a2ff;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #team-hero-banner { height: 300px; }
+    .hero-center-content h1 { font-size: 2rem; }
+    .team-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+}
